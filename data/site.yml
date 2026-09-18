@@ -77,6 +77,25 @@ foncier:
         constats:
           - "HTA passe au coin de la rue -> extension courte, coût a priori modéré"
           - "RISQUE PRINCIPAL : renforcement de ligne, coût potentiellement important"
+      - date: "2026-09-17"
+        evenement: "VISITE SUR SITE Enedis + APS (avant-projet sommaire) emis"
+        interlocutrice: "GABRIEL Sophie (chargee de projet Enedis)"
+        ref_enedis: "RAC-NMP-26-005657"
+        prescriptions_aps:
+          - "Creation de 2 boites de jonction HTA 150/150"
+          - "2 x 18 m de HTA 150 mm2 (soit ~36 m, et NON 260 m comme estime sur carte)"
+          - "Raccordement d'un C2 de 2 000 kVA"
+          - "Armoire privee HTA en domaine prive mais accessible depuis le domaine public"
+        lecture:
+          - "AUCUN renforcement mentionne -> le risque principal du doc 29 est ecarte"
+          - "2 boites de jonction = insertion en COUPURE D'ARTERE -> alimentation bouclee, pas antenne (resilience offerte)"
+          - "Partie reseau du raccordement : cout modeste attendu"
+        a_clarifier:
+          - "Pourquoi C2 et non C1 ? Option d'acheminement TURPE pour un profil plat 24/7 (enjeu : dizaines de k EUR/an)"
+          - "Le poste de livraison est-il inclus dans la proposition Enedis ?"
+          - "La PTF/le raccordement sont-ils TRANSFERABLES a un repreneur ?"
+        urbanisme: "DECLARATION PREALABLE probable pour le poste de livraison (construction nouvelle), meme sans PC pour le batiment"
+        ptf_attendue: "2026-10-17"    # sous 1 mois - RELANCER si rien
         a_confirmer_au_rdv:             # cf. doc 29 §4
           - "À partir de quand la capacité est-elle réservée ?"
           - "Montant + échéancier de l'acompte à l'acceptation"
@@ -162,3 +181,31 @@ occupant:                       # locataire du bâtiment - identifié via le dev
   contact: "LEGRUX Frédéric"
   lien_avec_proprietaire: "À CONFIRMER - même patronyme, devis adressé à Jacques DELBÈS"
   interet: "PISTE N°1 POUR LE PRM : c'est l'occupant, donc le titulaire du contrat d'électricité"
+
+drive_projet:                   # dossier Google Drive du projet (acces confirme 18/09/2026)
+  folder_id: "1O5K13UTdbpQND45uIjbOz9G-bxQcKQ5P"
+  documents_cles:
+    - { titre: "Retour qualif CP APS.docx", date: "2026-09-17", contenu: "APS Enedis : extrait cadastral, plan 1/2000, prescriptions techniques" }
+    - { titre: "Plan de masse - poste 2 MW", date: "2026-09-15", contenu: "implantation du poste + specification transfo 2000 kVA sec - doc de travail pour la visite" }
+    - { titre: "demande de mise sous tension.pdf", date: "2026-09-17", contenu: "formulaire Enedis vierge (PRO-RES_19E annexe 3) - etape AVAL, mise en service du poste + CONSUEL" }
+
+tenergie:                       # cf. doc 34 §5 - ouverture du 09/2026
+  statut: "INTERET REEL exprime par la cheffe de projet data centers"
+  perimetre_evoque: "developpement du projet, y compris hypothese d'ACHAT de la parcelle"
+  conflit_interets: "ACTIF - employeur envisageant d'acheter un actif de la famille du salarie, sur un dossier monte par lui"
+  regle_absolue: "La declaration ecrite doit PRECEDER la negociation. Declaree avant = contribution ; decouverte apres = soupcon."
+  a_faire_avant_tout_echange_commercial:
+    - "Declaration ecrite (manager + cheffe de projet + direction/RH)"
+    - "Verifier clause d'exclusivite et obligation de loyaute dans le contrat de travail"
+    - "Se retirer de l'instruction/evaluation/negociation cote Tenergie"
+    - "Laisser Tenergie traiter directement avec Jacques DELBES, proprietaire"
+  issues:
+    a_famille_vend_a_tenergie: "PROPRE - rien personnellement, le pere y gagne"
+    b_commission_ou_honoraire: "PIEGE - intenable comme salarie, rendrait suspecte chaque decision depuis aout"
+    c_capital_professionnel: "LA PLUS SOLIDE - il a apporte le projet et le porte ; cumulable avec (a)"
+  objectif_vise: "(a) + (c) ; ecarter (b)"
+  risque_miroir: "Ne JAMAIS presenter au pere l'interet d'une cheffe de projet comme une offre. S'il refuse une offre BTP ferme sur cette base et que Tenergie ne conclut pas, Charles en porte la responsabilite."
+  a_rapporter_du_prochain_echange: "UNE DATE ET UN CRITERE de decision, pas un enthousiasme"
+  resout: ["qui finance le raccordement", "d'ou vient la demande (via la JV data center)"]
+  ne_resout_pas: ["la valeur du foncier", "le montant de l'offre BTP"]
+  plan_b_a_maintenir: "demande locale (CCI Aveyron, Rodez Agglo) - gratuite a tester, cf. doc 33"
