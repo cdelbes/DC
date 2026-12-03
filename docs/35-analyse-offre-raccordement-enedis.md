@@ -183,19 +183,42 @@ d'exploitation** (formulaire en annexe 4).
 
 ## 5. 🟢 Deux informations à forte valeur, que l'offre apporte
 
-### 5.1 ⭐ La puissance limite du site est de **7,03 MW**
+### 5.1 ⭐ Le plafond du domaine HTA est de **7,03 MW** — à formuler correctement
 
 > *« La puissance de raccordement souhaitée est de 2000 kW et **la puissance limite pour un
 > raccordement en soutirage pour cette affaire est 7.03 MW**. »* (article 2.1)
 
-**C'est la donnée commerciale la plus précieuse du document, et elle est écrite par Enedis.**
-Le site n'est pas plafonné à 2 MW : il peut en accueillir **plus du triple**. Cela répond à
-l'objection récurrente *« 2 MW, c'est petit »* (doc 33) — le site n'est pas petit, c'est la
-demande initiale qui l'est.
+#### Ce que ce chiffre est — et ce qu'il n'est pas
 
-> **À utiliser systématiquement** auprès de Tenergie, des opérateurs et de tout acquéreur :
-> *« capacité de soutirage du site : jusqu'à 7 MW, attestée par Enedis dans l'offre de
-> raccordement. »*
+Cette ligne figure dans la rubrique **« Raccordement dans le domaine de tension de
+référence (càd ≤ min(40 MW ; 100/d MW)) »**. C'est une **règle réglementaire**, pas une
+mesure de capacité réseau.
+
+La formule donne le seuil au-delà duquel un site **ne peut plus être raccordé en HTA** et
+bascule en **HTB**, donc sous maîtrise d'ouvrage **RTE** — un projet d'une tout autre nature.
+`d` étant la distance au poste source, 100 / 7,03 ⇒ **d ≈ 14,2 km** du poste source ONET.
+*(Déduction de la formule imprimée dans l'offre ; à faire confirmer par Enedis.)*
+
+| Ce que 7,03 MW **signifie** | Ce que ça ne signifie **pas** |
+|---|---|
+| Le **plafond réglementaire** du raccordement **en HTA** à cet endroit | ❌ que 7 MW soient **disponibles** sur le réseau |
+| Au-delà, il faudrait passer en **HTB / RTE** | ❌ que 7 MW coûteraient le même prix |
+| Le site n'est **pas structurellement plafonné à 2 MW** | ❌ une capacité réservée ou réservable |
+
+**La capacité réellement mobilisable est une autre question** : la cartographie Enedis
+indiquait ~2,5 MW sur le départ le plus proche. Les 2 MW de l'offre en consomment donc
+probablement l'essentiel. **Voir le doc 36 pour l'analyse du coût d'une puissance
+supérieure.**
+
+> 🔴 **Formulation à NE PAS employer** : « capacité de soutirage du site : 7 MW ».
+> C'est faux et un professionnel le relèvera immédiatement.
+>
+> ✅ **Formulation juste** : *« Le site reste raccordable **en HTA jusqu'à 7 MW** — au-delà
+> il faudrait basculer en HTB. 2 MW sont chiffrés et offerts par Enedis ; la capacité
+> mobilisable au-delà reste à instruire. »*
+>
+> Ainsi formulé, l'argument reste fort et répond à l'objection *« 2 MW, c'est petit »*
+> (doc 33) : **le site n'est pas petit, c'est la demande initiale qui l'est.**
 
 ### 5.2 Architecture et paramètres techniques confirmés
 
@@ -293,8 +316,8 @@ informé (doc 34).
       informée
 
 ### À exploiter dès maintenant
-- [ ] ⭐ Diffuser l'information **« 7,03 MW de capacité attestée par Enedis »** dans toutes
-      les discussions en cours
+- [ ] ⭐ Diffuser l'argument **« raccordable en HTA jusqu'à 7 MW »** — en employant la
+      formulation exacte du §5.1, **pas** « 7 MW de capacité »
 
 ---
 
@@ -311,6 +334,6 @@ informé (doc 34).
 | **Si les 12 mois sont dépassés** | 🔴 **puissance libérée au profit d'autres demandeurs, offre caduque** |
 | **Désistement après acceptation** | 🔴 dépenses engagées dues, **sans réfaction** |
 | **Annexe 5** | 🔴 accès Enedis 24/7 **sans limite de durée**, interdiction de construire sur les câbles |
-| **Capacité du site** | ⭐ **7,03 MW** attestés — argument commercial majeur |
+| **Plafond HTA du site** | ⭐ **7,03 MW** — limite réglementaire avant bascule en HTB, **et non une capacité disponible** (doc 36) |
 | **Architecture** | 🟢 coupure d'artère (boucle), souterrain, 20 kV |
 | **Pouvoir de signature** | 🔴 **Charles n'est pas habilité** par le mandat simple du 13/08/2026 |

@@ -65,3 +65,4 @@ Un **business plan chiffré** couvrant :
 | `documents/HANDOFF-DC-Rodez-2026-08-27.pdf` | ⭐ **Hand-off PDF** (6 p.) — contexte complet + appel Datalok + 8 sujets à brainstormer. Conçu pour être transmis à un assistant IA en conversation vocale. Régénérable via `scripts/build_handoff_pdf.py` |
 | `docs/34-aps-enedis-et-ouverture-tenergie.md` | ⭐ **APS Enedis du 17/09** (2 x 18 m de HTA, pas de renforcement, coupure d'artère) + ⭐ **ouverture Tenergie** : conflit d'intérêts actif, les 3 issues, comment jouer |
 | `docs/35-analyse-offre-raccordement-enedis.md` | ⭐ **Analyse de l'Offre de Raccordement** (02/12/2026) : 9 112 € TTC et non 12 656 €, part réseau seule, échéance 02/03/2027, capacité site 7,03 MW, pouvoir de signature manquant |
+| `docs/36-puissance-superieure-cout-reel.md` | ⭐ **7 MW au même prix ?** Non — 7,03 MW est un plafond réglementaire HTA/HTB, pas une capacité. Pourquoi le prix décroche, et la question à poser à Enedis |
