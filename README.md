@@ -64,3 +64,4 @@ Un **business plan chiffré** couvrant :
 | `docs/33-compte-rendu-datalok-26-08.md` | ⭐ **CR Datalok** : 2 MW « petit mais faisable », Aveyron non bloquant, ⭐ **la demande doit être LOCALE** ; analyse de la prestation à 4 000 € |
 | `documents/HANDOFF-DC-Rodez-2026-08-27.pdf` | ⭐ **Hand-off PDF** (6 p.) — contexte complet + appel Datalok + 8 sujets à brainstormer. Conçu pour être transmis à un assistant IA en conversation vocale. Régénérable via `scripts/build_handoff_pdf.py` |
 | `docs/34-aps-enedis-et-ouverture-tenergie.md` | ⭐ **APS Enedis du 17/09** (2 x 18 m de HTA, pas de renforcement, coupure d'artère) + ⭐ **ouverture Tenergie** : conflit d'intérêts actif, les 3 issues, comment jouer |
+| `docs/35-analyse-offre-raccordement-enedis.md` | ⭐ **Analyse de l'Offre de Raccordement** (02/12/2026) : 9 112 € TTC et non 12 656 €, part réseau seule, échéance 02/03/2027, capacité site 7,03 MW, pouvoir de signature manquant |
